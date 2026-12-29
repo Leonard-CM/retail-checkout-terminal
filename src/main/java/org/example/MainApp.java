@@ -1,7 +1,5 @@
 package org.example;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class MainApp {
     public static void main(String[] args) {
 
@@ -91,7 +89,6 @@ public class MainApp {
 
         }
 
-        //boolean isVip = true;
         double grandTotal = 0;
         int loyaltyPointsEarned = 0;
         double vatAmount = 0;
@@ -122,8 +119,6 @@ public class MainApp {
         System.out.println("Customer ID:          " + cleanCode);
         System.out.println("VIP Status:           " + (isVip ? "Verified VIP" : "Standard"));
         System.out.println("----------------------------------------");
-
-        https://github.com/Leonard-CM/retail-checkout-terminal.git
 
         System.out.printf("Most Expensive Item:  R%.2f%n", highestItemPrice);
         System.out.printf("Average Item Price:   R%.2f%n", averageItemCost);

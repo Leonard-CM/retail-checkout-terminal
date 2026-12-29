@@ -62,7 +62,7 @@ Running Locally
 
 1. Requirements: JDK 17 .
 2. Clone the repository:bash
-git clone https://github.com<Leonard-CM>/retail-checkout-terminal.git
+git clone https://github.com/Leonard-CM/retail-checkout-terminal.git
 cd retail-checkout-terminal
 
 

@@ -25,7 +25,7 @@ public class MainApp {
             return;
         } else {
             cleanCode = loyaltyCode.trim().toUpperCase();
-            isVip = cleanCode.startsWith("VIP") && cleanCode.length() >= 8; // >= 8 instead of > 8
+            isVip = cleanCode.startsWith("VIP") && cleanCode.length() >= 8;
             System.out.println(isVip ? "VIP status confirmed: " + cleanCode : "Standard Customer: " + cleanCode);
         }
 
